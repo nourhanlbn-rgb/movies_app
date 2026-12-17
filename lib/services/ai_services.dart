@@ -15,7 +15,7 @@ class AiService {
   Future<String> ask(String prompt) async {
     try {
       final response = await _dio.post(
-        '/models/gemini-flash-latest:generateContent',
+        '/models/gemini-flash-lite-latest:generateContent',
         data: {
           'systemInstruction': {
             'parts': [
