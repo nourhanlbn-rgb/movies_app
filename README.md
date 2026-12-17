@@ -5,13 +5,13 @@ save favorites, and get movie recommendations from an AI assistant.
 
 ## Screenshots
 
-| Login                                               | Home                                   | Details                                      |
-| --------------------------------------------------- | -------------------------------------- | -------------------------------------------- |
-| ![Login](screenshots/Login%20Screen_Validation.jpg) | ![Home](screenshots/Home%20Screen.jpg) | ![Details](screenshots/Details%20Screen.jpg) |
+| Login                           | Home                          | Home (Light)                              |
+| ------------------------------- | ----------------------------- | ----------------------------------------- |
+| ![Login](screenshots/login.jpg) | ![Home](screenshots/home.jpg) | ![Home Light](screenshots/home_light.jpg) |
 
-| Favorites                                        | Assistant                                       |
-| ------------------------------------------------ | ----------------------------------------------- |
-| ![Favorites](screenshots/Favorites%20Screen.jpg) | ![Assistant](screenshots/Movie%20Assistant.jpg) |
+| Details                             | Favorites                               | Assistant                               |
+| ----------------------------------- | --------------------------------------- | --------------------------------------- |
+| ![Details](screenshots/details.jpg) | ![Favorites](screenshots/favorites.jpg) | ![Assistant](screenshots/assistant.jpg) |
 
 ## Features
 
