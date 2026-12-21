@@ -49,6 +49,15 @@ class _LoginScreanState extends ConsumerState<LoginScreen> {
                     ? 'Enter a valid email'
                     : null,
               ),
+              SizedBox(height: 12),
+              TextFormField(
+                controller: _passwordController,
+                obscureText: true,
+                decoration: InputDecoration(labelText: 'Password'),
+                validator: (value) => value == null || value.length < 6
+                    ? 'Password must be at least 6 characters'
+                    : null,
+              ),
               SizedBox(height: 24),
               ElevatedButton(onPressed: _submit, child: Text('Login')),
             ],
